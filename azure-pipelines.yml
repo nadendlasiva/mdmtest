@@ -8,18 +8,18 @@ pool:
   vmImage: ubuntu-latest
 
 variables:
-  serviceConnection: 'github.com_nadendlasiva'
+  serviceConnection: 'mdmtest'
   azureSubscriptionId: 'e36dfeb9-702e-4991-b103-5b44611fea3b'
   stateResourceGroup: 'rg-p-weu-state-001'
   stateStorageAccount: 'stdstatefile001'
   stateContainer: 'mdmtest'
-  stateKey: 'mdmteststate'
+  stateKey: 'mdmteststate.tfstate'
 
 steps:
 - checkout: self
 
 - task: AzureCLI@2
-  displayName: 'Terraform VNet Deployment'
+  displayName: 'Terraform Init, Validate and Deploy'
   inputs:
     azureSubscription: '$(serviceConnection)'
     scriptType: bash
