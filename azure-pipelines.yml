@@ -8,12 +8,12 @@ pool:
   vmImage: ubuntu-latest
 
 variables:
-  serviceConnection: 'sc-azure-terraform'
-  azureSubscriptionId: 'YOUR-SUBSCRIPTION-ID'
-  stateResourceGroup: 'YOUR-STATE-RG'
-  stateStorageAccount: 'YOUR-STORAGE-ACCOUNT'
-  stateContainer: 'tfstate'
-  stateKey: 'vnet-dev.tfstate'
+  serviceConnection: 'github.com_nadendlasiva'
+  azureSubscriptionId: 'e36dfeb9-702e-4991-b103-5b44611fea3b'
+  stateResourceGroup: 'rg-p-weu-state-001'
+  stateStorageAccount: 'stdstatefile001'
+  stateContainer: 'mdmtest'
+  stateKey: 'mdmteststate'
 
 steps:
 - checkout: self
